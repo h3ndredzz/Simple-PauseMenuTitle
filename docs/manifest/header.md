@@ -15,7 +15,7 @@ required, defines the pack's name, ID, version, and engine compatibility
   "description": "this pack has chicken butt",
   "uuid": "00000000-0000-0000-0000-000000000000",
   "version":[1, 0, 0],
-  "min_engine_version":[1, 26, 65],
+  "min_engine_version":[1, 26, 70],
   "pack_scope": "any"
 }
 ```
